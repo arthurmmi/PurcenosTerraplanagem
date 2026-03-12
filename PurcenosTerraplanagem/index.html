@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purcenos Terraplanagem</title>
+    <link rel="icon" type="image/png" href="img/Logo1.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<header>
+    <nav>
+        <div class="imglogo">
+            <img src="img/Logo.png" alt="logo">
+        </div>
+    </nav>
+    <div class="header-title">
+        <h1>Purcenos Terraplanagem</h1>
+    </div>
+
+    <div class="social-icons">
+        <a href="https://wa.link/my81es" target="_blank" rel="noopener noreferrer" class="whatsapp" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <a href="https://www.facebook.com/profile.php?id=61572992986049" target="_blank" rel="noopener noreferrer"
+            class="facebook" title="Facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+
+        <a href="https://www.instagram.com/purcenos.terraplanagem_/" target="_blank" rel="noopener noreferrer"
+            class="instagram" title="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="mailto:purceno.terraplanagem@gmail.com" target="_blank" rel="noopener noreferrer" class="email"
+            title="E-mail">
+            <i class="fas fa-envelope"></i>
+        </a>
+    </div>
+
+</header>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3 id="modal-title"></h3>
+        <p id="modal-text"></p>
+    </div>
+</div>
+
+<body>
+
+    <section class="hero">
+        <div class="box">
+
+            <div class="box-conteudo">
+                <h2>Excelência em Terraplanagem</h2>
+                <p class="subtitulo">Preparando o terreno certo para o seu projeto.</p>
+
+                <ul>
+                    <li>Terraplanagem Completa</li>
+                    <li>Escavações e Aterros</li>
+                    <li>Limpeza e Preparação de Terrenos</li>
+                    <li>Obras Residenciais, Comerciais e Industriais</li>
+                </ul>
+
+                <p class="descricao">
+                    Oferecemos soluções completas em terraplanagem, com equipamentos modernos,
+                    equipe qualificada e foco total em segurança, qualidade e eficiência.
+                </p>
+
+                <a href="https://wa.link/1qzvfe" target="_blank" rel="noopener noreferrer"
+                    class="btn-orcamento">Solicite um orçamento</a>
+            </div>
+            <div class="button" id="menu">
+                <a href="#servicos"><button> Serviços</button></a>
+                <a href="#quem-somos"><button> Quem somos</button></a>
+                <a href="#projetos"><button> Projetos</button></a>
+                <a href="#equipamentos"><button> Equipamentos</button></a>
+                <a href="#contato"><button> Contato</button></a>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+            <div class="box-conteudo">
+            </div>
+    </section>
+
+    <section class="galeria">
+
+        <h1>GALERIA DE OBRAS</h1>
+        <p>Acompanhe nossos trabalhos em ação.</p>
+
+        <div class="carousel-container">
+
+            <div class="carousel">
+
+                <div class="slide active">
+                    <img src="img/1.png">
+                </div>
+
+                <div class="slide">
+                    <img src="img/2.png">
+                </div>
+
+                <div class="slide">
+                    <img src="img/3.png">
+                </div>
+
+                <div class="slide">
+                    <img src="img/4.png">
+                </div>
+
+                <div class="slide">
+                    <img src="img/5.png">
+                </div>
+
+                <div class="slide">
+                    <img src="img/6.png">
+                </div>
+
+                <div class="slide">
+                    <img src="img/7.png">
+                </div>
+
+                <div class="slide">
+                    <img src="img/8.png">
+                </div>
+
+                <div class="slide">
+                    <img src="img/9.png">
+                </div>
+
+                <div class="slide">
+                    <img src="img/10.png">
+                </div>
+
+                <div class="slide">
+                    <img src="img/11.png">
+                </div>
+
+            </div>
+
+            <button class="arrow left">&#10094;</button>
+            <button class="arrow right">&#10095;</button>
+
+            <div class="indicators"></div>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="servicos" class="section-container">
+        <div class="section-header">
+            <h3>Nossos Serviços</h3>
+            <p class="subtitle">Soluções completas para sua obra do início ao fim.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon">🚜</div>
+                <h4>Terraplanagem</h4>
+                <p>Nivelamento e preparação de terrenos com precisão para qualquer tipo de construção.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🏗️</div>
+                <h4>Escavação</h4>
+                <p>Escavações para fundações, piscinas e subsolos com equipamentos adequados.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🧱</div>
+                <h4>Aterro e Desaterro</h4>
+                <p>Movimentação de terra eficiente para regularização de níveis topográficos.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🚮</div>
+                <h4>Limpeza de Terrenos</h4>
+                <p>Remoção de entulho e vegetação, deixando a área pronta para obras.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🌊</div>
+                <h4>Limpeza de Rios e Açudes</h4>
+                <p>Desassoreamento e manutenção de corpos d'água para recuperação da capacidade hídrica e ambiental.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🚧</div>
+                <h4>Demolição</h4>
+                <p>Demolição controlada com total segurança e descarte apropriado.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="quem-somos" class="section-container dark-bg">
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Quem Somos</h3>
+                <p>A <strong>Purcenos Terraplanagem</strong> é referência no setor, com anos de experiência
+                    transformando desafios em solos sólidos. Nossa missão é entregar qualidade e segurança em cada metro
+                    quadrado movimentado.</p>
+                <ul class="stats-list">
+                    <li><span class="number" data-target="50">0</span>+ <br>Obras Realizadas</li>
+                    <li><span class="number" data-target="100">0</span>% <br>Satisfação</li>
+                </ul>
+            </div>
+            <div class="about-image">
+                <div class="image-box">
+                    <span>Excelência <br>e Confiança</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="section-container">
+        <div class="section-header">
+            <h3>Projetos Recentes</h3>
+            <p class="subtitle">Veja o que já construímos juntos.</p>
+        </div>
+        <div class="carousel-container">
+            <div class="carousel">
+                <div class="slide active">
+                    <video autoplay muted loop playsinline>
+                        <source src="img/WhatsApp Video 2026-02-24 at 20.14.03.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="slide">
+                    <video autoplay muted loop playsinline>
+                        <source src="img/WhatsApp Video 2026-02-24 at 20.14.04.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="slide">
+                    <video autoplay muted loop playsinline>
+                        <source src="img/WhatsApp Video 2026-02-24 at 20.14.05.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="slide">
+                    <video autoplay muted loop playsinline>
+                        <source src="img/WhatsApp Video 2026-02-24 at 20.14.06.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="slide">
+                    <video autoplay muted loop playsinline>
+                        <source src="img/WhatsApp Video 2026-02-24 at 20.14.07.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="slide">
+                    <video autoplay muted loop playsinline>
+                        <source src="img/WhatsApp Video 2026-02-24 at 20.14.08.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+            <button class="arrow left">&#10094;</button>
+            <button class="arrow right">&#10095;</button>
+            <div class="indicators"></div>
+        </div>
+    </section>
+
+    <section id="equipamentos" class="section-container dark-bg">
+        <div class="section-header">
+            <h3>Nossa Frota</h3>
+            <p class="subtitle">Equipamentos modernos para alta performance.</p>
+        </div>
+        <div class="equipment-carousel">
+            <div class="equip-card">
+                <h4>Retroescavadeira case 580m</h4>
+                <p>Robustez e agilidade: a solução completa em retroescavadeira.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contato" class="section-container">
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3>Vamos conversar?</h3>
+                <p>Entre em contato para solicitar um orçamento sem compromisso.</p>
+                <div class="info-item">
+                    <strong>📍 Endereço:</strong>
+                    <p>Rua Anchieta Boa vista</p>
+                </div>
+                <div class="info-item">
+                    <strong>📞 Telefone:</strong>
+                    <p>(48) 99620-8921</p>
+                </div>
+                <div class="info-item">
+                    <strong>📧 Email:</strong>
+                    <p>purceno.terraplanagem@gmail.com</p>
+                </div>
+            </div>
+            <form id="formContato" class="formContato">
+                <input type="text" id="nome" placeholder="Nome" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="tel" id="telefone" placeholder="Telefone">
+                <textarea id="mensagem" placeholder="Mensagem"></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <footer id="rodape">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Serviços</h4>
+                <ul>
+                    <li><a href="#servicos">Escavação</a></li>
+                    <li><a href="#servicos">Nivelamento</a></li>
+                    <li><a href="#servicos">Aterro</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Quem Somos</h4>
+                <ul>
+                    <li><a href="#quem-somos">Nossa História</a></li>
+                    <li><a href="#quem-somos">Missão e Visão</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Projetos</h4>
+                <ul>
+                    <li><a href="#projetos">Obras Realizadas</a></li>
+                    <li><a href="#projetos">Clientes</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Equipamentos</h4>
+                <ul>
+                    <li><a href="#equipamentos">Nossa Frota</a></li>
+                    <li><a href="#equipamentos">Manutenção</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contatos</h4>
+                    <ul>
+                        <li>
+                            <a href="mailto:purceno.terraplanagem@gmail.com">
+                                📧 purceno.terraplanagem@gmail.com
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.link/my81es" target="_blank" rel="noopener noreferrer">
+                                💬 WhatsApp
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.google.com/maps/@-28.6836814,-49.4081491,3a,57.4y,94.88h,82.94t/data=!3m7!1e1!3m5!1sp6cfGk5uzlexx9q69D_ogw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D7.06284075896933%26panoid%3Dp6cfGk5uzlexx9q69D_ogw%26yaw%3D94.88179377565262!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MDIwMy4wIKXMDSoKLDEwMDc5MjA3MUgBUAM%3D"
+                                target="_blank" rel="noopener noreferrer">
+                                📍 Localização
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Purcenos Terraplanagem. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="java.js"></script>
+</body>
+
+</html>
